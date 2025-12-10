@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Ladduuuuu 💕</title>
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: 'Dancing Script', cursive;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 3.5em;
+      color: #ff4d88;
+      margin-top: 50px;
+    }
+    p {
+      font-size: 1.6em;
+      color: #cc0066;
+      width: 70%;
+      margin: auto;
+    }
+    .section {
+      margin: 50px 0;
+      padding: 20px;
+    }
+    img {
+      width: 60%;
+      max-width: 400px;
+      margin: 20px;
+      border-radius: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      background: pink;
+      animation: fall 5s infinite;
+      top: -10px;
+    }
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(100vh) rotate(360deg); }
+    }
+    .flowers {
+      font-size: 2em;
+    }
+    iframe {
+      border-radius: 12px;
+      margin: 20px;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <h1>💖 Happy Birthday mieee laddduuuu 💖</h1>
+
+  <div class="section">
+    <p>To the most amazing person in my life — you mean the world to me.  
+       Your smile makes everything brighter, and you feels like home.  
+       I’m so lucky to have you 💕</p>
+    <div class="flowers">💐🌸🌷🌺🌹🌻</div>
+  </div>
+
+
+  <!-- Songs -->
+  <div class="section">
+    <h2>Our Playlist 🎶</h2>
+    <p>Some songs that remind me of us and how special you are 💞
+Remember that i started to listen to aujla cuz of you mie girll😭💋</p>
+    
+        <!-- Extra songs -->
+    <iframe src="https://open.spotify.com/embed/track/0cYohCh24y1aMjJmcS9RBl?utm_source=generator" 
+            width="300" height="80" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+
+    <iframe src="https://open.spotify.com/embed/track/0tgVpDi06FyKpA1z0VMD4v?utm_source=generator" 
+            width="300" height="80" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+
+    <iframe src="https://open.spotify.com/embed/track/3ExgWVPWOQts9RVBkqpdic?utm_source=generator" 
+            width="300" height="80" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+  </div>
+
+  <!-- More Cute Message -->
+  <div class="section">
+    <p>Every moment with you feels like magic ✨  
+       I want to hold your hand, laugh with you, and make endless memories together.  
+       You’re not just my bestiee — you’re my happiness, my safe place, and my forever, you are everything to me, I love you more than anything else miee sweetyyy. 💕</p>
+    <div class="flowers">🌸🌹💐🌷🌻🌺</div>
+  </div>
+
+  <!-- Confetti script -->
+  <script>
+    function createConfetti() {
+      const confetti = document.createElement('div');
+      confetti.classList.add('confetti');
+      confetti.style.left = Math.random() * window.innerWidth + 'px';
+      confetti.style.backgroundColor = ['#ff99cc','#ff66b2','#ffb3d9','#ff80bf'][Math.floor(Math.random()*4)];
+      confetti.style.animationDuration = (Math.random()*3+2) + 's';
+      document.body.appendChild(confetti);
+      setTimeout(() => confetti.remove(), 5000);
+    }
+    setInterval(createConfetti, 200);
+  </script>
+
+</body>
+</html>
